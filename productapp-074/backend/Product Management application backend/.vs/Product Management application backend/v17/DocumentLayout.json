@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\asp\\Downloads\\productapp-074\\backend\\Product Management application backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{41EF3804-1EFA-4C1A-8807-7867F99D1C52}|Product Management application backend\\Product Management application backend.csproj|c:\\users\\asp\\downloads\\productapp-074\\backend\\product management application backend\\product management application backend\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41EF3804-1EFA-4C1A-8807-7867F99D1C52}|Product Management application backend\\Product Management application backend.csproj|solutionrelative:product management application backend\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41EF3804-1EFA-4C1A-8807-7867F99D1C52}|Product Management application backend\\Product Management application backend.csproj|c:\\users\\asp\\downloads\\productapp-074\\backend\\product management application backend\\product management application backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{41EF3804-1EFA-4C1A-8807-7867F99D1C52}|Product Management application backend\\Product Management application backend.csproj|solutionrelative:product management application backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41EF3804-1EFA-4C1A-8807-7867F99D1C52}|Product Management application backend\\Product Management application backend.csproj|c:\\users\\asp\\downloads\\productapp-074\\backend\\product management application backend\\product management application backend\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41EF3804-1EFA-4C1A-8807-7867F99D1C52}|Product Management application backend\\Product Management application backend.csproj|solutionrelative:product management application backend\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41EF3804-1EFA-4C1A-8807-7867F99D1C52}|Product Management application backend\\Product Management application backend.csproj|c:\\users\\asp\\downloads\\productapp-074\\backend\\product management application backend\\product management application backend\\product management application backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{41EF3804-1EFA-4C1A-8807-7867F99D1C52}|Product Management application backend\\Product Management application backend.csproj|solutionrelative:product management application backend\\product management application backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\asp\\Downloads\\productapp-074\\backend\\Product Management application backend\\Product Management application backend\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Product Management application backend\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\asp\\Downloads\\productapp-074\\backend\\Product Management application backend\\Product Management application backend\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Product Management application backend\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T10:17:24.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\asp\\Downloads\\productapp-074\\backend\\Product Management application backend\\Product Management application backend\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Product Management application backend\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\asp\\Downloads\\productapp-074\\backend\\Product Management application backend\\Product Management application backend\\Models\\Product.cs",
+              "RelativeToolTip": "Product Management application backend\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T10:16:38.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\asp\\Downloads\\productapp-074\\backend\\Product Management application backend\\Product Management application backend\\appsettings.json",
+              "RelativeDocumentMoniker": "Product Management application backend\\appsettings.json",
+              "ToolTip": "C:\\Users\\asp\\Downloads\\productapp-074\\backend\\Product Management application backend\\Product Management application backend\\appsettings.json",
+              "RelativeToolTip": "Product Management application backend\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-16T11:26:45.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product Management application backend.csproj",
+              "DocumentMoniker": "C:\\Users\\asp\\Downloads\\productapp-074\\backend\\Product Management application backend\\Product Management application backend\\Product Management application backend.csproj",
+              "RelativeDocumentMoniker": "Product Management application backend\\Product Management application backend.csproj",
+              "ToolTip": "C:\\Users\\asp\\Downloads\\productapp-074\\backend\\Product Management application backend\\Product Management application backend\\Product Management application backend.csproj",
+              "RelativeToolTip": "Product Management application backend\\Product Management application backend.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-16T11:13:36.823Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
