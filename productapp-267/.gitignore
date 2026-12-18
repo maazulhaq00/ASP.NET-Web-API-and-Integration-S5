@@ -1,0 +1,10 @@
+# Backend
+**/bin/
+**/obj/
+**/*.user
+**/.vs/
+
+# Frontend
+**/node_modules/
+**/.angular/
+**/dist/

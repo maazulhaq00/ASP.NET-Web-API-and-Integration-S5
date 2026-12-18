@@ -1,0 +1,24 @@
+.app-toolbar {
+  height: 64px;
+  padding: 0 24px;
+  background: #005cbb;
+  color: #ffffff;
+}
+
+.brand {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.tagline {
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.page {
+  padding: 28px 16px;
+}
