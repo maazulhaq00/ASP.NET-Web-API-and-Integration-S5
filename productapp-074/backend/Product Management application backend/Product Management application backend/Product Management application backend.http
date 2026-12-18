@@ -1,0 +1,6 @@
+@Product_Management_application_backend_HostAddress = http://localhost:5261
+
+GET {{Product_Management_application_backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
